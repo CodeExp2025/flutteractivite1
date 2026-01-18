@@ -1,18 +1,19 @@
 import 'package:flutter/material.dart';
+import 'redacteur_interface.dart';
 
 void main() {
-  runApp(const MonAppli());
+  runApp(const MonApplication());
 }
 
-class MonAppli extends StatelessWidget {
-  const MonAppli({super.key});
+class MonApplication extends StatelessWidget {
+  const MonApplication({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Magazine',
       debugShowCheckedModeBanner: false,
-      home: const PageAccueil(),
+      home: const RedacteurInterface(),
     );
   }
 }
